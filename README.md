@@ -14,25 +14,59 @@
 
 ---
 
-## 本期核对（2026-10-13）
+## 📢 本期更新（2026-12-05）
+
+`更新 2026-12-05` · `收录 46 家（主清单 30 + 新收录 16）` · `本站实测 16 家` · `套餐已核验 41 家` · `资料整理 5 家`
+
+- **跨界云改价**（本站 2026-12-02 记录）：最低月付 ¥20 → **¥23.9**（轻云 Lite 160GB / 月），`kuajie` 券后 ¥19.12，档位移到高价档。
+- **拼好连调价**（本站 2026-10-24 记录）：最低月付 ¥9.9 → **¥19.9**，档位从低价走量移到主流性价比。
+- **补录套餐表**：新收录 16 家和主清单里 5 家补进了套餐表；其中第三方整理的标「据公开资料整理」，没有实测的不写测速。
+- **订阅口径更新**：本站合作品牌暂不提供订阅链接（跨界云例外：官方客户端免订阅，也支持第三方客户端）；拼好连已确认提供；其余外部品牌尚未确定。
+
+**目录**　[本期更新](#-本期更新2026-12-05) · [快速选择](#快速选择) · [完整清单](#完整清单30-家) · [逐家速览](#逐家速览30-家) · [08-23 之后新收录与补录套餐表](#08-23-之后新收录16-家) · [纯价格表](#纯价格表不受推荐影响) · [每 GB 成本](#每-gb-流量成本排序) · [晚高峰实测](#晚高峰实测数据16-家) · [编辑评分](#编辑评分与算法19-家) · [风险名单](#风险名单) · [按场景选](#按场景怎么选) · [订阅方式](#按订阅方式流量重置筛选30-家) · [常见问题](#常见问题189-条)
+
+## 快速选择
+
+| 你的需求 | 先看这几家 | 为什么 |
+| --- | --- | --- |
+| 先花最少试一个月（月付 ≤¥18） | [edgenova](https://www.jichangyyds.com/brands/edgenova/)、[可信云](https://www.jichangyyds.com/brands/kexinyun/)、[快狸](https://www.jichangyyds.com/brands/kuaili/)、[速界](https://www.jichangyyds.com/brands/sujie/) | 月付最低一档；它们都不提供订阅链接，要用各家自己的客户端 |
+| 要把订阅导入 Clash / Shadowrocket 等第三方客户端 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 跨界云官方客户端免订阅且支持第三方客户端；拼好连本站确认提供订阅链接 |
+| 晚高峰一定要稳（线路优先） | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 专线 / 中转类线路；没有一家全都最好，先月付试一个晚高峰 |
+| 想用优惠码 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[一翻云](https://www.jichangyyds.com/brands/yifanyun/)、[唯兔云](https://www.jichangyyds.com/brands/weituyun/) | 跨界云 `kuajie` 券后 ¥19.12 ；一翻云 `1FLYYUN` 券后 ¥18 ；唯兔云 `rabbit` 券后 ¥17.91 |
+| 看重本站实测数据 | 见〈晚高峰实测数据〉一节 | 16 家有本站实测记录（✅），其余没有实测的不写测速数字 |
+| iPhone / Shadowrocket 用户 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 按「Shadowrocket 机场推荐」专题的筛选条件取，不是推荐榜顺序 |
+
+> **资料口径图例**：✅ 本站实测（有本站晚高峰实测记录，见实测数据一节，含日期） · 📋 套餐已核验（套餐与价格取自官网或本站核对的截图，本站未实测） · 📝 资料整理（套餐表为公开资料整理，或只有价格没有套餐表）。
+> 排序含合作关系，推荐位（快速选择、场景前三）只放与本站有合作关系的品牌；不编测速、不编解锁。
+
+---
+
+## 本期核对（2026-12-05）
 
 开头摘要写于 2026-08-23 建库时，里面的数字（30 家、16 家实测、865 个节点、价格最低等）都指当时那 30 家。下面这一节每次刷新都会重写，写清楚这一期核对了什么、变了什么。
 
 | 项目 | 本期 |
 | --- | --- |
-| 核对日期 | 2026-10-13 |
-| 仓库内容更新 | 2026-11-01（新增 3 篇指南：ss机场、机场导航、机场查；上表价格数据仍为 2026-10-13 核对） |
+| 核对日期 | 2026-12-05 |
+| 仓库内容更新 | 2026-12-05（价格数据刷新，新增订阅链接排行榜一节与 1 篇指南 [好用的机场推荐](docs/guides/好用的机场推荐-上手难度看哪几项.md)；此前 2026-11-01 新增 3 篇指南：ss机场、机场导航、机场查） |
+| 核对范围 | 价格、优惠码、套餐流量与中央库逐项比对；本次没有逐家重新打开官网，实测数据没有重测 |
 | 数据来源 | 机场YYDS 中央库（价格、优惠码、套餐、订阅方式、实测记录） |
 | 主清单范围 | 08-23 那 30 家，价格与优惠码按本期核对值刷新 |
 | 30 家里最低月付 | 动力港 ¥8 |
 | 30 家里本站实测香港中位最快 | 一翻云 145.64 MB/s |
 | 30 家里编辑评分最高 | 可信云 4.4 / 5（开头摘要里的评分是 08-23 的值。之后两处变化让各家分数变了：「价格竞争力」按全部在营品牌的价格区间算，新收录的低价品牌把区间拉宽了；券后价改为按有效期和适用人群计算，过期码或仅限新人的码不再计入） |
-| 08-23 之后新收录 | 15 家，单列在 [08-23 之后新收录](#08-23-之后新收录15-家)，不并入主清单各表 |
+| 08-23 之后新收录 | 16 家，单列在 [08-23 之后新收录](#08-23-之后新收录16-家)，不并入主清单各表 |
 | 算上新收录的最低月付 | 杏花云 ¥3（开头摘要说的「价格最低」只针对 30 家主清单） |
 
-**本期变动（与上一期 README 的纯价格表逐家比对）**
+**本期变动（与上一期 README 逐家比对）**
 
-- 30 家的最低月付与优惠码均无变化
+- 拼好连 最低月付 ¥9.9 → ¥19.9（本站 2026-10-24 记录），档位 低价走量 → 主流性价比
+- 跨界云 最低月付 ¥20 → ¥23.9（本站 2026-12-02 记录），券后 ¥16 → ¥19.12，档位 主流性价比 → 高价档
+- 每 GB 成本表、编辑评分、场景表按中央库现值重算
+- 新收录 +1：灵猫网络（2026-10-25 补录价格与套餐表）；新收录共 16 家
+- 套餐表补录：新收录 16 家，另主清单 5 家（星岛梦 / 唯兔云 / edgenova / 可信云 / sogo云）补第三方整理的套餐表，标「据公开资料整理」
+- 订阅口径：合作品牌 = 暂不提供订阅链接（跨界云例外）；拼好连 = 提供；其余外部品牌 = 尚未确定
+- 其余品牌的最低月付与优惠码和上一期一致
 
 ---
 
@@ -51,7 +85,7 @@
 | 推荐榜含合作关系，**在榜单上方就写明** | 不宣称「客观中立」「不接受付费改名次」——做不到的承诺是负债 |
 | 同时提供**不受推荐影响**的纯价格表与每 GB 成本表 | 不把商业排序伪装成数据结论 |
 
-> **本页数据为 2026-10-13 的快照。** 机场的价格、线路、可用性会变化，
+> **本页数据为 2026-12-05 的快照。** 机场的价格、线路、可用性会变化，
 > 下单前请以官网当前信息为准。本仓库不承诺持续更新。
 
 ---
@@ -79,13 +113,101 @@
 
 | 档位 | 价格区间 | 典型线路 | 适合谁 | 收录 |
 | --- | --- | --- | --- | ---: |
-| 低价走量 | ¥8 – 18 | 公网直连 / 隧道中转 | 预算敏感、白天为主、先试水 | 9 家 |
+| 低价走量 | ¥8 – 18 | 公网直连 / 隧道中转 | 预算敏感、白天为主、先试水 | 8 家 |
 | 主流性价比 | ¥19 – 20 | 优质 BGP 中转、部分 CN2 | 大多数人的最终落点 | 9 家 |
-| 高价档 | ¥24 – 30 | IPLC / IEPL 内网专线 | 晚高峰零容忍、AI 与跨境业务 | 12 家 |
+| 高价档 | ¥23.9 – 30 | IPLC / IEPL 内网专线 | 晚高峰零容忍、AI 与跨境业务 | 13 家 |
 
 延伸阅读：[IPLC、IEPL、中转、直连有什么区别](docs/articles/iplc-iepl-zhongzhuan-zhilian.md)
 
 ---
+
+## 订阅链接排行榜
+
+排序是编辑决定的，含合作关系，不是按价格、速度或打分算出来的；本页没有测速，也没有评分。
+
+数据更新：2026-11-12。完整榜单与逐家依据见 [机场YYDS 订阅链接排行榜](https://www.jichangyyds.com/dingyue/)。
+
+### 1. WgetCloud
+
+**一分钱一分货：老牌专线（2022 年起）、只有季付和年付，适合长期当主力，比如海外社媒运营、跨境办公等需要长期稳定线路的场景。**
+
+站长主推 · 提供订阅链接 · 只有季付和年付，没有月付 · 基础、优质、精品三档专线
+
+订阅链接：提供（用户后台有「订阅中心」，2026-11-12 确认）。主域 2022 年 11 月注册。
+
+| 套餐 / 价格 |
+| --- |
+| 基础专线 · ¥357 / 230G 每 30 天重置（季付，约 ¥119 / 月） |
+| 基础专线 · ¥1188 / 280G（年付，约 ¥99 / 月） |
+| 优质专线 · ¥387 / 250G（季付，约 ¥129 / 月） |
+| 优质专线 · ¥1308 / 320G（年付，约 ¥109 / 月） |
+| 精品专线 · ¥417 / 270G（季付，约 ¥139 / 月） |
+| 精品专线 · ¥1428 / 360G（年付，约 ¥119 / 月） |
+
+- 只有季付和年付，没有月付；价格是用户后台里的实付价，2026-11-12，以官网下单页为准
+- 带宽：基础 200 Mbps、优质 300 Mbps、精品 500 Mbps；在线 IP 数 / 连接数分别是 3 / 300、4 / 800、5 / 1500
+- 节点：基础、优质各 15 个，精品 29 个，覆盖五大洲
+- 禁止多人共享；新疆不可用
+
+> 季付、年付实付价，2026-11-12 用户后台确认，以官网下单页为准。
+
+### 2. 灯塔 CLOUD
+
+提供订阅链接 · 高级线路，主打稳定与专线（三线 IEPL）· 季付三档
+
+订阅链接：提供（2026-10-15 确认）。
+
+| 套餐 / 价格 |
+| --- |
+| Lite · ¥69.99 / 80GB（季付） |
+| Pro · ¥119.99 / 400GB（季付） |
+| Ultra · ¥199.99 / 1000GB（季付） |
+| 1TB 不限时流量包 · ¥650 |
+
+- 季付价，2026-10-15，以官网为准
+- 线路三线 IEPL，设备数不限，首购 85 折码 off85
+
+> 2026-10-15，季付，以官网为准。
+
+### 3. 拼好连
+
+提供订阅链接 · 平价入门，预算有限先试 · 月付四档
+
+订阅链接：提供（2026-10-15 确认）；落地页只写了支持第三方客户端导入，没有点名软件。
+
+| 套餐 / 价格 |
+| --- |
+| 天天尝鲜拼 · ¥19.9 / 50GB（月付） |
+| 万人好评拼 · ¥35 / 100GB（月付） |
+| 至尊金牌拼 · ¥68 / 200GB（月付） |
+| 跨境全球拼 · ¥120 / 350GB（月付） |
+| 随心充能包 · ¥70 / 150GB（一次性，不限时） |
+
+- 运营方在购买流程里写明：「无法提供相关教程和使用说明。不会使用请勿购买，没有退款政策」
+- 运营方写明：「常规套餐默认每月订单日重置流量，您当月未使用完的流量，不会累积到下个月」
+- 运营方建议季付起购；同时连接设备「无限制」（2026-10-24 套餐页）
+- 价格取自站内 2026-10-24 记录，以官网下单页为准
+
+> 价格取自站内 2026-10-24 记录，以官网下单页为准。
+
+### 4. 跨界云
+
+提供订阅链接 · 支持第三方客户端，也有官方客户端 · 月付四档
+
+订阅链接：提供（2026-10-19 站长确认）；支持第三方客户端，订阅链接向商家领取。
+
+| 套餐 / 价格 |
+| --- |
+| 轻云 Lite · ¥23.9 / 160GB（月付） |
+| 跃云 Leap · ¥47.9 / 420GB（月付） |
+| 凌云 Soar · ¥107.9 / 1000GB（月付） |
+| 无界 Infinity · ¥155.9 / 2200GB（月付） |
+| 跨界年付版 · ¥114.9 / 80GB 每月（年付） |
+
+- 除订阅链接外，还有官方客户端，邮箱密码登录，不需要订阅链接
+- 价格取自站内 2026-12-02 记录，以官网下单页为准
+
+> 价格取自站内 2026-12-02 记录，以官网下单页为准。
 
 ## 完整清单（30 家）
 
@@ -97,75 +219,77 @@
 >
 > 不受推荐影响的排序：[纯价格表](#纯价格表不受推荐影响) · [每 GB 成本](#每-gb-流量成本排序)
 
-### 低价走量（9 家，¥8 – 18）
+> 📌 **关于表里的第三方外部品牌**：动力港、极速Cloud 与本站没有合作关系，它们的价格作为事实留在表里（纯价格表、每 GB 成本表同理），**不进「快速选择」和场景「前三」这类推荐位**。推荐位只放与本站有合作关系的品牌（含拼好连）。
 
-| 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 |
-| --- | ---: | --- | ---: | ---: | ---: |
-| [动力港](https://www.jichangyyds.com/brands/dongligang/) | ¥8 | — | — | 2.9 | 70 |
-| [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) ⚠️ | ¥9.9 | — | — | 数据不足 | — |
-| [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | `EN888` | — | 4.3 | 42 |
-| [可信云](https://www.jichangyyds.com/brands/kexinyun/) | ¥15 | `KEXIN85` | ¥12.75 | 4.4 | 50 |
-| [快狸](https://www.jichangyyds.com/brands/kuaili/) | ¥15 | — | — | 4.3 | 38 |
-| [速界](https://www.jichangyyds.com/brands/sujie/) | ¥15 | `sj888` | — | 4.3 | 52 |
-| [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | ¥17 | — | — | 4.2 | 48 |
-| [极连云](https://www.jichangyyds.com/brands/jilianyun/) | ¥18 | — | — | 4.2 | 55 |
-| [光年梯](https://www.jichangyyds.com/brands/guangnianti/) ⚠️ | ¥18 | — | — | 4.3 | 62 |
+### 低价走量（8 家，¥8 – 18）
 
-> ⚠️ **拼好连**：下单前必看（运营方在购买流程中明确标示的原文，非本站推断）：「无法提供相关教程和使用说明。不会使用请勿购买，没有退款政策」——即不提供客户端配置或使用指导，且没有退款政策，需自行解决或另找教程；不熟悉 Clash / Shadowrocket 导入订阅的用户，请先确认自己能独立完成配置再购买。2026-10-09 核对：运营方套餐为四档月付（另有季度 / 半年 / 一年周期）加一个一次性流量包：天天尝鲜拼 ¥9.9 / 100GB · 万人好评拼 ¥19.9 / 200GB · 至尊金牌拼 ¥50 / 600GB · 跨境全球拼 ¥79 / 1TB；随心充能包 ¥45 / 150GB 不限时。页面标示一年周期相对月付约省 18% / 16% / 17% / 6%（四档依次），未直接给出年付总价，本站不反推、不写入价格表。运营方建议季付起购。本站尚未对拼好连做任何测速、解锁或晚高峰实测，以下均为运营方页面标示、本站未核实：天天尝鲜拼限速 200Mbps、覆盖 11 国；万人好评拼限速 400Mbps、覆盖 16 国；至尊金牌拼不限速、覆盖 18 国；跨境全球拼标示全量精选节点含高阶专属航线；随心充能包覆盖 18 国、1Gbps；各档客户端限 3 台；另宣称解锁 Netflix / YouTube、4K / 8K、ChatGPT 优化、BGP + IEPL 线路与 SLA 99.99%。¥888 VIP 包场拼为定制业务（独享 IP / 指定落地 / 专线，需工单或 Telegram 洽谈），不参与普通套餐性价比比较。运营方还表示：注册送免费体验，试用觉得不好用可以不付费（付费后仍按上面的无退款政策）——本站未核实。拼好连运营方与本站有合作关系。本站建议：先买一个月自己测，好用再续长周期。
+| 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 | 资料口径 |
+| --- | ---: | --- | ---: | ---: | ---: | :---: |
+| [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | ¥17 | — | — | 4.2 | 48 | ✅ |
+| [极连云](https://www.jichangyyds.com/brands/jilianyun/) | ¥18 | — | — | 4.2 | 55 | ✅ |
+| [光年梯](https://www.jichangyyds.com/brands/guangnianti/) ⚠️ | ¥18 | — | — | 4.3 | 62 | ✅ |
+| [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | `EN888` | — | 4.3 | 42 | ✅📝 |
+| [可信云](https://www.jichangyyds.com/brands/kexinyun/) | ¥15 | `KEXIN85` | ¥12.75 | 4.4 | 50 | ✅📝 |
+| [快狸](https://www.jichangyyds.com/brands/kuaili/) | ¥15 | — | — | 4.3 | 38 | ✅ |
+| [速界](https://www.jichangyyds.com/brands/sujie/) | ¥15 | `sj888` | — | 4.3 | 52 | ✅ |
+| [动力港](https://www.jichangyyds.com/brands/dongligang/) | ¥8 | — | — | 2.9 | 70 | 📋 |
+
+> ⚠️ **光年梯**：该机场 2026-04-09 公告已关闭通用订阅链接、暂不支持第三方开源客户端（Clash / v2rayN / Shadowrocket 等），需改用其自研客户端，登录识别码为 guangnianti。截至 2026-07-31 本站复核，未见解除该限制的新公告。如果你依赖第三方客户端，下单前请先向其客服确认订阅链接是否已恢复。
 >
 > ⚠️ **edgenova** 折后价的适用条件：EN888 是节点故障补偿码，**仅限续费用户**，且官方标明限时 2 个月，新用户不适用
 >
 > ⚠️ **可信云** 折后价的适用条件：KEXIN85 全场 85 折。另有年付专属 TRUST2026（80 折），仅适用于年付，不适用月付
 >
 > ⚠️ **速界** 折后价的适用条件：sj888 是节点故障补偿码，**仅限续费用户**，且官方标明限时 2 个月，新用户不适用
->
-> ⚠️ **光年梯**：该机场 2026-04-09 公告已关闭通用订阅链接、暂不支持第三方开源客户端（Clash / v2rayN / Shadowrocket 等），需改用其自研客户端，登录识别码为 guangnianti。截至 2026-07-31 本站复核，未见解除该限制的新公告。如果你依赖第三方客户端，下单前请先向其客服确认订阅链接是否已恢复。
 
 ### 主流性价比（9 家，¥19 – 20）
 
-| 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 |
-| --- | ---: | --- | ---: | ---: | ---: |
-| [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) ⚠️ | ¥19 | `wuyou666` | — | 数据不足 | — |
-| [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | ¥19.9 | `rabbit` | ¥17.91 | 4.0 | 30 |
-| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥20 | `kuajie` | ¥16 | 3.6 | — |
-| [暮光加速](https://www.jichangyyds.com/brands/muguang/) | ¥20 | `mm88` | — | 数据不足 | — |
-| [一翻云](https://www.jichangyyds.com/brands/yifanyun/) ⚠️ | ¥20 | `1FLYYUN` | ¥18 | 4.3 | 85 |
-| [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | ¥20 | `ermao888` | — | 4.1 | 40 |
-| [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | ¥20 | — | — | 3.5 | 33 |
-| [U1S1](https://www.jichangyyds.com/brands/u1s1/) | ¥20 | `U1S1` | — | 3.7 | 49 |
-| [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | ¥20 | `ld88` | — | 数据不足 | — |
+| 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 | 资料口径 |
+| --- | ---: | --- | ---: | ---: | ---: | :---: |
+| [暮光加速](https://www.jichangyyds.com/brands/muguang/) | ¥20 | `mm88` | — | 数据不足 | — | 📋 |
+| [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) ⚠️ | ¥19 | `wuyou666` | — | 数据不足 | — | 📋 |
+| [一翻云](https://www.jichangyyds.com/brands/yifanyun/) ⚠️ | ¥20 | `1FLYYUN` | ¥18 | 4.3 | 85 | ✅ |
+| [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | ¥20 | `ermao888` | — | 4.1 | 40 | ✅ |
+| [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | ¥20 | — | — | 3.5 | 33 | ✅ |
+| [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | ¥19.9 | `rabbit` | ¥17.91 | 4.0 | 30 | ✅📝 |
+| [U1S1](https://www.jichangyyds.com/brands/u1s1/) | ¥20 | `U1S1` | — | 3.7 | 49 | ✅ |
+| [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | ¥20 | `ld88` | — | 数据不足 | — | 📋 |
+| [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) ⚠️ | ¥19.9 | — | — | 数据不足 | — | 📋 |
 
 > ⚠️ **无忧链接**：该机场已暂时关闭原订阅链接按钮，Clash / Shadowrocket 等第三方客户端需联系客服单独定制加密订阅，主推自研客户端（2026-08-03 档案记录，未见解除公告）。依赖第三方客户端的用户下单前请先向客服确认。
 >
 > ⚠️ **无忧链接** 折后价的适用条件：仅限新用户首单；¥79 MINI 年付包不适用
 >
-> ⚠️ **唯兔云** 折后价的适用条件：需在结算页「有优惠券？」处手动填入并点「验证」
->
-> ⚠️ **跨界云** 折后价的适用条件：月付/季付/半年/年付/两年/三年各档及流量重置均可用，不限新老用户，未设有效期；⚠️ 跨界年付版（¥96/60GB）与跨界·不限时包（¥200/300GB）不适用；跨界年付版（¥150/100GB）是否适用以结算页为准
->
 > ⚠️ **一翻云**：该机场已全面停止发放订阅链接，改为只用官方自研客户端：用官网注册的邮箱与密码登录客户端即可，Clash / Shadowrocket 等第三方客户端用不了。（站长 2026-09-04 确认）
 >
 > ⚠️ **一翻云** 折后价的适用条件：已在结算页实测：轻享版月付 ¥20 → ¥18。页面未标明适用人群与有效期
 >
+> ⚠️ **唯兔云** 折后价的适用条件：需在结算页「有优惠券？」处手动填入并点「验证」
+>
 > ⚠️ **U1S1** 折后价的适用条件：U1S1 是**新人特惠** 85 折，老用户不适用；官方注明「96 年包不适用」
+>
+> ⚠️ **拼好连**（10-24 调价为 ¥19.9 起，档位随之移到主流性价比）：下单前必看（运营方在购买流程中明确标示的原文，非本站推断）：「无法提供相关教程和使用说明。不会使用请勿购买，没有退款政策」——即不提供客户端配置或使用指导，且没有退款政策，需自行解决或另找教程；不熟悉 Clash / Shadowrocket 导入订阅的用户，请先确认自己能独立完成配置再购买。2026-10-24 按本站核对的官网截图更新：运营方套餐为四档月付：天天尝鲜拼 ¥19.9 / 50GB · 万人好评拼 ¥35 / 100GB · 至尊金牌拼 ¥68 / 200GB · 跨境全球拼 ¥120 / 350GB；另有一次性流量包：随心充能包（不限时） ¥70 / 150GB。本站不反推年付价格，也没有写入年付数字。本站尚未对拼好连做任何测速、解锁或晚高峰实测，运营方页面上写的限速、覆盖国家数、解锁与 SLA 等说法本站均未核实，所以这里不转述。拼好连运营方与本站有合作关系。本站建议：先买一个月自己测，好用再续长周期。
 
-### 高价档（12 家，¥24 – 30）
+### 高价档（13 家，¥23.9 – 30）
 
-| 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 |
-| --- | ---: | --- | ---: | ---: | ---: |
-| [闪跃](https://www.jichangyyds.com/brands/shanyue/) | ¥24 | `shanyue` | — | 3.2 | — |
-| [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | ¥24 | `yxr888` | — | 数据不足 | — |
-| [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | ¥25 | — | — | 3.6 | 88 |
-| [Firefly](https://www.jichangyyds.com/brands/firefly/) | ¥25 | `firefly` | — | 数据不足 | — |
-| [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | ¥25 | `nmw888` | ¥22.5 | 3.9 | 88 |
-| [sogo云](https://www.jichangyyds.com/brands/sogoyun/) | ¥25 | `SOGO88` | ¥22 | 4.1 | 45 |
-| [宇宙云](https://www.jichangyyds.com/brands/yuzhouyun/) | ¥25 | `YUZHOU553` | ¥20 | 4.2 | 60 |
-| [FlyV](https://www.jichangyyds.com/brands/flyv/) | ¥25 | `fly20` | — | 数据不足 | — |
-| [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | ¥25 | `tiziyun` | — | 数据不足 | — |
-| [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | ¥27 | — | — | 数据不足 | — |
-| [浪网](https://www.jichangyyds.com/brands/langwang/) | ¥30 | `lw88` | — | 数据不足 | — |
-| [极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) ⚠️ | ¥30 | `ikds88` | — | 数据不足 | — |
+| 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 | 资料口径 |
+| --- | ---: | --- | ---: | ---: | ---: | :---: |
+| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥23.9 | `kuajie` | ¥19.12 | 3.4 | — | 📋 |
+| [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | ¥27 | — | — | 数据不足 | — | 📋 |
+| [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | ¥25 | — | — | 3.6 | 88 | ✅ |
+| [闪跃](https://www.jichangyyds.com/brands/shanyue/) | ¥24 | `shanyue` | — | 3.2 | — | 📋 |
+| [Firefly](https://www.jichangyyds.com/brands/firefly/) | ¥25 | `firefly` | — | 数据不足 | — | 📋 |
+| [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | ¥25 | `nmw888` | ¥22.5 | 3.9 | 88 | ✅📝 |
+| [sogo云](https://www.jichangyyds.com/brands/sogoyun/) | ¥25 | `SOGO88` | ¥22 | 4.1 | 45 | ✅📝 |
+| [宇宙云](https://www.jichangyyds.com/brands/yuzhouyun/) | ¥25 | `YUZHOU553` | ¥20 | 4.2 | 60 | ✅ |
+| [FlyV](https://www.jichangyyds.com/brands/flyv/) | ¥25 | `fly20` | — | 数据不足 | — | 📋 |
+| [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | ¥25 | `tiziyun` | — | 数据不足 | — | 📋 |
+| [浪网](https://www.jichangyyds.com/brands/langwang/) | ¥30 | `lw88` | — | 数据不足 | — | 📋 |
+| [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | ¥24 | `yxr888` | — | 数据不足 | — | 📋 |
+| [极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) ⚠️ | ¥30 | `ikds88` | — | 数据不足 | — | 📋 |
 
+> ⚠️ **跨界云** 折后价的适用条件：月付/季付/半年/年付/两年/三年各档及流量重置均可用，不限新老用户，未设有效期；⚠️ 跨界年付版（¥114.9/80GB）与三个跨界·不限时包（¥129/200GB、¥239/400GB、¥399/800GB）不适用；跨界年付版（¥179/130GB）是否适用以结算页为准
+>
 > ⚠️ **闪跃** 折后价的适用条件：新人优惠，限用 1 次；适用于闪动 / 飞跃 / 瞬移 / 跃迁四档，月付至三年付均可
 >
 > ⚠️ **Firefly** 折后价的适用条件：仅限新用户首单；¥96 年付版不适用
@@ -182,156 +306,321 @@
 
 ## 逐家速览（30 家）
 
-每家一句话，全部取自中央库字段；没有记录的写「未实测 / 待核实」，不补形容词。顺序同上面的推荐榜（含合作关系）。
+每家一句话，全部取自中央库字段；行首是资料口径（✅ 本站实测 · 📋 套餐已核验 · 📝 资料整理，见上方图例）；没有记录的写「未实测 / 待核实」，不补形容词。顺序同上面的推荐榜（含合作关系）。
 
 ### 跨界云
 
-最低月付 ¥20（轻云 Lite，120GB / 月）；优惠码 `kuajie`，券后 ¥16；订阅：官方客户端免订阅，也支持第三方客户端；只有运营方测试报告，本站未实测。 [档案](docs/brands/kuajieyun.md)
+📋 最低月付 ¥23.9（轻云 Lite，160GB / 月）；优惠码 `kuajie`，券后 ¥19.12；订阅：官方客户端免订阅，也支持第三方客户端（订阅链接向商家领取，本站 2026-10-19 确认）；只有运营方测试报告，本站未实测。 [档案](docs/brands/kuajieyun.md)
 
 ### 微风网络
 
-最低月付 ¥27（乘风 (Riding)，200GB / 月）；订阅：提供订阅链接，部分第三方客户端不支持；本站未实测。 [档案](docs/brands/weifengwangluo.md)
+📋 最低月付 ¥27（乘风 (Riding)，200GB / 月）；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/weifengwangluo.md)
 
 ### 飞猫云
 
-最低月付 ¥25；订阅：提供订阅链接，部分第三方客户端不支持；本站晚高峰实测香港中位 60.48 MB/s（2026-07-21）。 [档案](docs/brands/feimaoyun.md)
+✅ 最低月付 ¥25；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 60.48 MB/s（2026-07-21）。 [档案](docs/brands/feimaoyun.md)
 
 ### 暮光加速
 
-最低月付 ¥20（基础版，120GB / 月）；优惠码 `mm88`；订阅：待核实；本站未实测。 [档案](docs/brands/muguang.md)
+📋 最低月付 ¥20（基础版，120GB / 月）；优惠码 `mm88`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/muguang.md)
 
 ### 闪跃
 
-最低月付 ¥24（闪动 Flicker，150GB / 月）；优惠码 `shanyue`；订阅：提供订阅链接，部分第三方客户端不支持；只有运营方测试报告，本站未实测。 [档案](docs/brands/shanyue.md)
+📋 最低月付 ¥24（闪动 Flicker，150GB / 月）；优惠码 `shanyue`；订阅：暂不提供订阅链接，只能用它自己的客户端；只有运营方测试报告，本站未实测。 [档案](docs/brands/shanyue.md)
 
 ### Firefly
 
-最低月付 ¥25（Firefly Lite，150GB / 月）；优惠码 `firefly`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/firefly.md)
+📋 最低月付 ¥25（Firefly Lite，150GB / 月）；优惠码 `firefly`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/firefly.md)
 
 ### 无忧链接
 
-最低月付 ¥19（舒心链接，100GB / 月）；优惠码 `wuyou666`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/wuyoulianjie.md)
+📋 最低月付 ¥19（舒心链接，100GB / 月）；优惠码 `wuyou666`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/wuyoulianjie.md)
 
 ### 一翻云
 
-最低月付 ¥20（轻享版，150GB / 月）；优惠码 `1FLYYUN`，券后 ¥18；订阅：只用官方客户端（不提供第三方订阅）；本站晚高峰实测香港中位 145.64 MB/s（2026-07-21）。 [档案](docs/brands/yifanyun.md)
+✅ 最低月付 ¥20（轻享版，150GB / 月）；优惠码 `1FLYYUN`，券后 ¥18；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 145.64 MB/s（2026-07-21）。 [档案](docs/brands/yifanyun.md)
 
 ### 星岛梦
 
-最低月付 ¥25；优惠码 `nmw888`，券后 ¥22.5；订阅：提供订阅链接，部分第三方客户端不支持；本站晚高峰实测香港中位 54.76 MB/s（2026-07-21）。 [档案](docs/brands/xingdaomeng.md)
+✅📝 最低月付 ¥25；优惠码 `nmw888`，券后 ¥22.5；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 54.76 MB/s（2026-07-21）。 [档案](docs/brands/xingdaomeng.md)
 
 ### 光速云
 
-最低月付 ¥17；订阅：提供订阅链接，部分第三方客户端不支持；本站晚高峰实测香港中位 123.1 MB/s（2026-07-20）。 [档案](docs/brands/guangsuyun.md)
+✅ 最低月付 ¥17；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 123.1 MB/s（2026-07-20）。 [档案](docs/brands/guangsuyun.md)
 
 ### 二猫云
 
-最低月付 ¥20；优惠码 `ermao888`；订阅：提供订阅链接，部分第三方客户端不支持；本站晚高峰实测香港中位 93.32 MB/s（2026-07-21）。 [档案](docs/brands/ermaoyun.md)
+✅ 最低月付 ¥20；优惠码 `ermao888`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 93.32 MB/s（2026-07-21）。 [档案](docs/brands/ermaoyun.md)
 
 ### 全球云
 
-最低月付 ¥20；订阅：提供订阅链接，部分第三方客户端不支持；本站晚高峰实测香港中位 86.73 MB/s（2026-07-20）。 [档案](docs/brands/quanqiuyun.md)
+✅ 最低月付 ¥20；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 86.73 MB/s（2026-07-20）。 [档案](docs/brands/quanqiuyun.md)
 
 ### 唯兔云
 
-最低月付 ¥19.9；优惠码 `rabbit`，券后 ¥17.91；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 73.25 MB/s（2026-07-19）。 [档案](docs/brands/weituyun.md)
+✅📝 最低月付 ¥19.9；优惠码 `rabbit`，券后 ¥17.91；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 73.25 MB/s（2026-07-19）。 [档案](docs/brands/weituyun.md)
 
 ### U1S1
 
-最低月付 ¥20；优惠码 `U1S1`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 78.94 MB/s（2026-07-19）。 [档案](docs/brands/u1s1.md)
+✅ 最低月付 ¥20；优惠码 `U1S1`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 78.94 MB/s（2026-07-19）。 [档案](docs/brands/u1s1.md)
 
 ### 极连云
 
-最低月付 ¥18；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 125.35 MB/s（2026-07-21）。 [档案](docs/brands/jilianyun.md)
+✅ 最低月付 ¥18；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 125.35 MB/s（2026-07-21）。 [档案](docs/brands/jilianyun.md)
 
 ### 光年梯
 
-最低月付 ¥18；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 82.06 MB/s（2026-07-19）。 [档案](docs/brands/guangnianti.md)
+✅ 最低月付 ¥18；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 82.06 MB/s（2026-07-19）。 [档案](docs/brands/guangnianti.md)
 
 ### edgenova
 
-最低月付 ¥15；优惠码 `EN888`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 114.16 MB/s（2026-07-21）。 [档案](docs/brands/edgenova.md)
+✅📝 最低月付 ¥15；优惠码 `EN888`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 114.16 MB/s（2026-07-21）。 [档案](docs/brands/edgenova.md)
 
 ### 可信云
 
-最低月付 ¥15；优惠码 `KEXIN85`，券后 ¥12.75；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 121.55 MB/s（2026-07-20）。 [档案](docs/brands/kexinyun.md)
+✅📝 最低月付 ¥15；优惠码 `KEXIN85`，券后 ¥12.75；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 121.55 MB/s（2026-07-20）。 [档案](docs/brands/kexinyun.md)
 
 ### 快狸
 
-最低月付 ¥15（月狸月付小套餐，50GB / 月）；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 91.02 MB/s（2026-07-19）。 [档案](docs/brands/kuaili.md)
+✅ 最低月付 ¥15（月狸月付小套餐，50GB / 月）；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 91.02 MB/s（2026-07-19）。 [档案](docs/brands/kuaili.md)
 
 ### sogo云
 
-最低月付 ¥25；优惠码 `SOGO88`，券后 ¥22；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 102.82 MB/s（2026-07-21）。 [档案](docs/brands/sogoyun.md)
+✅📝 最低月付 ¥25；优惠码 `SOGO88`，券后 ¥22；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 102.82 MB/s（2026-07-21）。 [档案](docs/brands/sogoyun.md)
 
 ### 速界
 
-最低月付 ¥15（单月试用 15 元，50GB / 月）；优惠码 `sj888`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 95.6 MB/s（2026-07-19）。 [档案](docs/brands/sujie.md)
+✅ 最低月付 ¥15（单月试用 15 元，50GB / 月）；优惠码 `sj888`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 95.6 MB/s（2026-07-19）。 [档案](docs/brands/sujie.md)
 
 ### 宇宙云
 
-最低月付 ¥25（行星基础版，120GB / 月）；优惠码 `YUZHOU553`，券后 ¥20；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 94.25 MB/s（2026-07-20）。 [档案](docs/brands/yuzhouyun.md)
+✅ 最低月付 ¥25（行星基础版，120GB / 月）；优惠码 `YUZHOU553`，券后 ¥20；订阅：暂不提供订阅链接，只能用它自己的客户端；本站晚高峰实测香港中位 94.25 MB/s（2026-07-20）。 [档案](docs/brands/yuzhouyun.md)
 
 ### FlyV
 
-最低月付 ¥25（入门方案，150GB / 月）；优惠码 `fly20`；订阅：待核实；本站未实测。 [档案](docs/brands/flyv.md)
+📋 最低月付 ¥25（入门方案，150GB / 月）；优惠码 `fly20`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/flyv.md)
 
 ### 梯子云
 
-最低月付 ¥25（初阶网络 · 基础视界，125GB / 月）；优惠码 `tiziyun`；订阅：待核实；本站未实测。 [档案](docs/brands/tiziyun.md)
+📋 最低月付 ¥25（初阶网络 · 基础视界，125GB / 月）；优惠码 `tiziyun`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/tiziyun.md)
 
 ### 浪网
 
-最低月付 ¥30（入门，150GB / 月）；优惠码 `lw88`；订阅：待核实；本站未实测。 [档案](docs/brands/langwang.md)
+📋 最低月付 ¥30（入门，150GB / 月）；优惠码 `lw88`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/langwang.md)
 
 ### 灵动云
 
-最低月付 ¥20（拂风，100GB / 月）；优惠码 `ld88`；订阅：待核实；本站未实测。 [档案](docs/brands/lingdongyun.md)
+📋 最低月付 ¥20（拂风，100GB / 月）；优惠码 `ld88`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/lingdongyun.md)
 
 ### 隐形人
 
-最低月付 ¥24（白银纪元，144GB / 月）；优惠码 `yxr888`；订阅：待核实；本站未实测。 [档案](docs/brands/yinxingren.md)
+📋 最低月付 ¥24（白银纪元，144GB / 月）；优惠码 `yxr888`；订阅：暂不提供订阅链接，只能用它自己的客户端；本站未实测。 [档案](docs/brands/yinxingren.md)
 
 ### 拼好连
 
-最低月付 ¥9.9（天天尝鲜拼，100GB / 月）；订阅：待核实；本站未实测。 [档案](docs/brands/pinhaolian.md)
+📋 最低月付 ¥19.9（天天尝鲜拼，50GB / 月）；订阅：提供订阅链接（本站确认）；价格、档位以官网下单页为准；本站未实测。 [档案](docs/brands/pinhaolian.md)
 
 ### 极速Cloud
 
-最低月付 ¥30（月付-1000G，100GB / 月（标称1000G·倍率10倍））；优惠码 `ikds88`；订阅：未写明；本站未实测。 [档案](docs/brands/jisucloud.md)
+📋 最低月付 ¥30（月付-1000G，100GB / 月（标称1000G·倍率10倍））；优惠码 `ikds88`；订阅：是否提供订阅链接尚未确定（本站没有核实到）；本站未实测。 [档案](docs/brands/jisucloud.md)
 
 ### 动力港
 
-最低月付 ¥8（驱逐舰，100GB / 月）；订阅：未写明；本站未实测。 [档案](docs/brands/dongligang.md)
+📋 最低月付 ¥8（驱逐舰，100GB / 月）；订阅：是否提供订阅链接尚未确定（本站没有核实到）；本站未实测。 [档案](docs/brands/dongligang.md)
 
 ---
 
-## 08-23 之后新收录（15 家）
+## 08-23 之后新收录（16 家）
 
 > **口径**：下面这些品牌在 2026-08-23 建库时还不在本清单里，之后才收进机场YYDS 中央库，并核实到独立官网。
 > 它们**不计入**开头摘要的「30 家」，也不进上面的完整清单、纯价格表、每 GB 成本表和场景表。
 > 开头摘要里「价格最低」这类说法只针对那 30 家，不包括这里。
 > 顺序 = 本站推荐榜顺序（含合作关系）。「进入中央库」取自主站数据文件的提交记录。
 
-| 机场品牌 | 最低月付 | 优惠码 | 券后 | 档位 | 进入中央库 | 本站实测 |
-| --- | ---: | --- | ---: | --- | --- | --- |
-| [大佬云](https://www.jichangyyds.com/brands/dalaoyun/) | ¥23 | — | — | 高价档 | 2026-09-22 | 无 |
-| [榴莲云](https://www.jichangyyds.com/brands/liulianyun/) | ¥24 | `ll88` | — | 高价档 | 2026-09-22 | 无 |
-| [闪电鼠](https://www.jichangyyds.com/brands/shandianshu/) | ¥22 | — | — | 主流性价比 | 2026-09-22 | 无 |
-| [环球梯](https://www.jichangyyds.com/brands/huanqiuti/) | ¥23 | — | — | 高价档 | 2026-09-22 | 无 |
-| [神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/) | ¥23 | — | — | 高价档 | 2026-09-22 | 无 |
-| [云界线](https://www.jichangyyds.com/brands/yunjiexian/) | ¥25 | — | — | 高价档 | 2026-09-22 | 无 |
-| [财路云](https://www.jichangyyds.com/brands/cailuyun/) | ¥6＊ | — | — | 低价走量 | 2026-09-12 | 无 |
-| [山水云](https://www.jichangyyds.com/brands/shanshuiyun/) | ¥12＊ | — | — | 低价走量 | 2026-07-22 | 无 |
-| [秒秒云](https://www.jichangyyds.com/brands/miaomiaoyun/) | ¥9＊ | — | — | 低价走量 | 2026-07-22 | 无 |
-| [宝云](https://www.jichangyyds.com/brands/baoyun/) | ¥4＊ | — | — | 低价走量 | 2026-09-12 | 无 |
-| [九云](https://www.jichangyyds.com/brands/jiuyun/) | ¥6＊ | — | — | 低价走量 | 2026-09-12 | 无 |
-| [锦云](https://www.jichangyyds.com/brands/jinyun/) | ¥6＊ | — | — | 低价走量 | 2026-09-12 | 无 |
-| [鲤云](https://www.jichangyyds.com/brands/liyun/) | ¥5＊ | — | — | 低价走量 | 2026-09-12 | 无 |
-| [AndyCloud](https://www.jichangyyds.com/brands/andycloud/) | ¥5＊ | — | — | 低价走量 | 2026-09-24 | 无 |
-| [杏花云](https://www.jichangyyds.com/brands/xinghuayun/) | ¥3＊ | — | — | 低价走量 | 2026-09-24 | 无 |
+| 机场品牌 | 最低月付 | 优惠码 | 券后 | 档位 | 进入中央库 | 本站实测 | 资料口径 |
+| --- | ---: | --- | ---: | --- | --- | --- | :---: |
+| [大佬云](https://www.jichangyyds.com/brands/dalaoyun/) | ¥23 | — | — | 高价档 | 2026-09-22 | 无 | 📋 |
+| [榴莲云](https://www.jichangyyds.com/brands/liulianyun/) | ¥24 | `ll88` | — | 高价档 | 2026-09-22 | 无 | 📋 |
+| [闪电鼠](https://www.jichangyyds.com/brands/shandianshu/) | ¥22 | — | — | 主流性价比 | 2026-09-22 | 无 | 📋 |
+| [环球梯](https://www.jichangyyds.com/brands/huanqiuti/) | ¥23 | — | — | 高价档 | 2026-09-22 | 无 | 📋 |
+| [神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/) | ¥23 | — | — | 高价档 | 2026-09-22 | 无 | 📋 |
+| [云界线](https://www.jichangyyds.com/brands/yunjiexian/) | ¥25 | — | — | 高价档 | 2026-09-22 | 无 | 📋 |
+| [财路云](https://www.jichangyyds.com/brands/cailuyun/) | ¥6＊ | — | — | 低价走量 | 2026-09-12 | 无 | 📋 |
+| [山水云](https://www.jichangyyds.com/brands/shanshuiyun/) | ¥12＊ | — | — | 低价走量 | 2026-07-22 | 无 | 📋 |
+| [秒秒云](https://www.jichangyyds.com/brands/miaomiaoyun/) | ¥9＊ | — | — | 低价走量 | 2026-07-22 | 无 | 📋 |
+| [宝云](https://www.jichangyyds.com/brands/baoyun/) | ¥4＊ | — | — | 低价走量 | 2026-09-12 | 无 | 📋 |
+| [九云](https://www.jichangyyds.com/brands/jiuyun/) | ¥6＊ | — | — | 低价走量 | 2026-09-12 | 无 | 📋 |
+| [锦云](https://www.jichangyyds.com/brands/jinyun/) | ¥6＊ | — | — | 低价走量 | 2026-09-12 | 无 | 📋 |
+| [鲤云](https://www.jichangyyds.com/brands/liyun/) | ¥5＊ | — | — | 低价走量 | 2026-09-12 | 无 | 📋 |
+| [AndyCloud](https://www.jichangyyds.com/brands/andycloud/) | ¥5＊ | — | — | 低价走量 | 2026-09-24 | 无 | 📋 |
+| [杏花云](https://www.jichangyyds.com/brands/xinghuayun/) | ¥3＊ | — | — | 低价走量 | 2026-09-24 | 无 | 📋 |
+| [灵猫网络](https://www.jichangyyds.com/brands/lingmao/) | ¥25 | — | — | 高价档 | 2026-09-12 | 无 | 📋 |
+
+> 本节里与本站没有合作关系的第三方外部品牌（财路云、山水云、秒秒云、宝云、九云、锦云、鲤云、AndyCloud、杏花云）只作价格与套餐事实，不构成推荐，也不进快速选择与场景「前三」。
+
+> 灵猫网络 2026-09-12 进入中央库，价格与套餐表 2026-10-25 才按官网套餐页资料补录，所以这一期才列进来。
 
 每家档案在 `docs/brands/`，价格以官网结算页为准。
+
+### 补录的套餐表（16 家）
+
+套餐表 2026-10-25 补进中央库。来源口径写在每家标题下：**据公开资料整理** = 第三方整理的公开资料，本站未逐项核验；**官网套餐页 / 本站核对的截图** = 取自官网并经本站核对，本站同样未实测。每 GB 一栏只在流量写明「/ 月」时才算。
+
+**大佬云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 年付活动包 | 60GB / 月 | 年付 ¥96 | — |
+| 初云·入门版 | 130GB / 月 | ¥23 | ¥0.18 |
+| 凌云·基础版 | 300GB / 月 | ¥43 | ¥0.14 |
+| 御云·高级版 | 600GB / 月 | ¥73 | ¥0.12 |
+
+**榴莲云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 榴莲包·年付特惠版 | 60GB / 月 | 年付 ¥96 | — |
+| 轻享包 | 140GB / 月 | ¥24 | ¥0.17 |
+| 畅享包 | 260GB / 月 | ¥40 | ¥0.15 |
+| 尊享包 | 420GB / 月 | ¥60 | ¥0.14 |
+| 榴莲王 | 750GB / 月 | ¥100 | ¥0.13 |
+
+**闪电鼠**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 限时钜惠小包 | 60GB / 月 | 年付 ¥96 | — |
+| 闪电鼠·轻快版 | 120GB / 月 | ¥22 | ¥0.18 |
+| 闪电鼠·疾速版 | 250GB / 月 | ¥40 | ¥0.16 |
+| 闪电鼠·雷霆版 | 500GB / 月 | ¥70 | ¥0.14 |
+
+**环球梯**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 环球学生套餐（3 台设备） | 60GB / 月 | 年付 ¥96 | — |
+| 环球轻享（3 台设备） | 120GB / 月 | ¥23 | ¥0.19 |
+| 环球畅游（5 台设备） | 240GB / 月 | ¥39 | ¥0.16 |
+| 环球尊享（10 台设备） | 600GB / 月 | ¥69 | ¥0.12 |
+
+**神行加速**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 神行·尝鲜包 | 120GB / 月 | ¥23 | ¥0.19 |
+| 神行·基础包 | 260GB / 月 | ¥40 | ¥0.15 |
+| 神行·尊享包 | 520GB / 月 | ¥72 | ¥0.14 |
+
+**云界线**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 云界年付小包 | 60GB / 月 | 年付 ¥96 | — |
+| 轻云·基础版 | 150GB / 月 | ¥25 | ¥0.17 |
+| 凌云·进阶版 300GB | 300GB / 月 | ¥45 | ¥0.15 |
+| 凌云·进阶版 600GB | 600GB / 月 | ¥75 | ¥0.12 |
+
+**财路云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 月付 300G | 300GB / 月 | ¥6 | ¥0.02 |
+| 月付 600G | 600GB（重置周期未核对） | ¥10 | — |
+| 月付 1200G | 1200GB（重置周期未核对） | ¥15 | — |
+| 季付 500G | 500GB（重置周期未核对） | — | — |
+
+**山水云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 琴 | 100GB / 月 | ¥12 | ¥0.12 |
+| 200G | 200GB（重置周期未核对） | ¥20 | — |
+| 500G | 500GB（重置周期未核对） | ¥39 | — |
+| 季付 128G | 128GB（重置周期未核对） | — | — |
+| 年付 128G | 128GB（重置周期未核对） | 年付 ¥129 | — |
+| 年付 64G | 64GB（重置周期未核对） | 年付 ¥88 | — |
+
+**秒秒云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 128G/月-探花 | 128GB / 月 | ¥9 | ¥0.07 |
+| 256G/月-榜眼 | 256GB / 月 | ¥15 | ¥0.06 |
+| 512G/月-状元 | 512GB / 月 | ¥29 | ¥0.06 |
+| 特惠64G | 64GB / 月 | — | — |
+| 特惠100G | 100GB / 月 | 年付 ¥88 | — |
+
+**宝云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 月付200G-福宝 | 200GB / 月 | ¥4 | ¥0.02 |
+| 月付500G-财宝 | 500GB / 月 | ¥8 | ¥0.02 |
+| 月付1000G-金宝 | 1000GB / 月 | ¥13 | ¥0.01 |
+| 季付500G-轻量特惠 | 500GB / 月 | — | — |
+
+**九云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 招财版 | 150GB（重置周期未核对） | ¥6 | — |
+| 聚财版 | 300GB（重置周期未核对） | ¥9 | — |
+| 旺财版 | 600GB（重置周期未核对） | ¥16 | — |
+| 季付 200G | 200GB（重置周期未核对） | — | — |
+| 年付 400G | 400GB（重置周期未核对） | 年付 ¥99 | — |
+
+**锦云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 体验版 | 50GB（重置周期未核对） | ¥6 | — |
+| 日常版 | 100GB（重置周期未核对） | ¥9 | — |
+| 办公版 | 200GB（重置周期未核对） | ¥16 | — |
+| 日常版 pro | 100GB（重置周期未核对） | ¥25 | — |
+| 办公版 pro | 200GB（重置周期未核对） | ¥50 | — |
+| 季付 64G | 64GB（重置周期未核对） | — | — |
+| 年付 128G | 128GB（重置周期未核对） | 年付 ¥99 | — |
+
+**鲤云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 月付100G小鲤 | 100GB / 月 | ¥5 | ¥0.05 |
+| 月付200G中鲤 | 200GB / 月 | ¥8 | ¥0.04 |
+| 月付400G大鲤 | 400GB / 月 | ¥15 | ¥0.04 |
+| 特惠季付128G | 128GB / 月 | — | — |
+| 特惠年付256G | 256GB / 月 | 年付 ¥96 | — |
+
+**AndyCloud**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 年付-50G | 50GB / 月 | 年付 ¥30 | — |
+| 月付-100G | 100GB（重置周期未核对） | ¥5 | — |
+| 月付-300G | 300GB（重置周期未核对） | ¥10 | — |
+| 月付-500G | 500GB（重置周期未核对） | ¥15 | — |
+| 月付-1000G | 1000GB（重置周期未核对） | ¥25 | — |
+
+**杏花云**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 轻量版 | 200GB / 月 | ¥3 | ¥0.01 |
+| 标准版 | 500GB（重置周期未核对） | ¥6 | — |
+| 专业版 | 1000GB（重置周期未核对） | ¥10 | — |
+| 年付 50G | 50GB / 月 | 年付 ¥12 | — |
+| 年付 100G | 100GB / 月 | 年付 ¥24 | — |
+
+**灵猫网络**（📋 · 取自官网套餐页（中央库记录），本站未实测）
+
+| 套餐 | 流量 | 月付 | 每 GB |
+| --- | --- | ---: | ---: |
+| 月付Small | 150GB / 月 | ¥25 | ¥0.17 |
+| 季付Small | 150GB / 月 | — | — |
+| 季付Big | 300GB / 月 | — | — |
+| 年付小包 | 45GB / 月 | 年付 ¥85 | — |
+| 年付Small | 150GB / 月 | 年付 ¥195 | — |
+| 年付Big | 300GB / 月 | 年付 ¥295 | — |
 
 ---
 
@@ -342,23 +631,23 @@
 | # | 机场品牌 | 最低月付 | 优惠码 | 券后 | 档位 |
 | ---: | --- | ---: | --- | ---: | --- |
 | 1 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | ¥8 | — | — | 低价走量 |
-| 2 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | ¥9.9 | — | — | 低价走量 |
-| 3 | [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | `EN888` | — | 低价走量 |
-| 4 | [可信云](https://www.jichangyyds.com/brands/kexinyun/) | ¥15 | `KEXIN85` | ¥12.75 | 低价走量 |
-| 5 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | ¥15 | — | — | 低价走量 |
-| 6 | [速界](https://www.jichangyyds.com/brands/sujie/) | ¥15 | `sj888` | — | 低价走量 |
-| 7 | [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | ¥17 | — | — | 低价走量 |
-| 8 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | ¥18 | — | — | 低价走量 |
-| 9 | [光年梯](https://www.jichangyyds.com/brands/guangnianti/) | ¥18 | — | — | 低价走量 |
-| 10 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) | ¥19 | `wuyou666` | — | 主流性价比 |
+| 2 | [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | `EN888` | — | 低价走量 |
+| 3 | [可信云](https://www.jichangyyds.com/brands/kexinyun/) | ¥15 | `KEXIN85` | ¥12.75 | 低价走量 |
+| 4 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | ¥15 | — | — | 低价走量 |
+| 5 | [速界](https://www.jichangyyds.com/brands/sujie/) | ¥15 | `sj888` | — | 低价走量 |
+| 6 | [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | ¥17 | — | — | 低价走量 |
+| 7 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | ¥18 | — | — | 低价走量 |
+| 8 | [光年梯](https://www.jichangyyds.com/brands/guangnianti/) | ¥18 | — | — | 低价走量 |
+| 9 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) | ¥19 | `wuyou666` | — | 主流性价比 |
+| 10 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | ¥19.9 | — | — | 主流性价比 |
 | 11 | [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | ¥19.9 | `rabbit` | ¥17.91 | 主流性价比 |
-| 12 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥20 | `kuajie` | ¥16 | 主流性价比 |
-| 13 | [暮光加速](https://www.jichangyyds.com/brands/muguang/) | ¥20 | `mm88` | — | 主流性价比 |
-| 14 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | ¥20 | `1FLYYUN` | ¥18 | 主流性价比 |
-| 15 | [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | ¥20 | `ermao888` | — | 主流性价比 |
-| 16 | [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | ¥20 | — | — | 主流性价比 |
-| 17 | [U1S1](https://www.jichangyyds.com/brands/u1s1/) | ¥20 | `U1S1` | — | 主流性价比 |
-| 18 | [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | ¥20 | `ld88` | — | 主流性价比 |
+| 12 | [暮光加速](https://www.jichangyyds.com/brands/muguang/) | ¥20 | `mm88` | — | 主流性价比 |
+| 13 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | ¥20 | `1FLYYUN` | ¥18 | 主流性价比 |
+| 14 | [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | ¥20 | `ermao888` | — | 主流性价比 |
+| 15 | [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | ¥20 | — | — | 主流性价比 |
+| 16 | [U1S1](https://www.jichangyyds.com/brands/u1s1/) | ¥20 | `U1S1` | — | 主流性价比 |
+| 17 | [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | ¥20 | `ld88` | — | 主流性价比 |
+| 18 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥23.9 | `kuajie` | ¥19.12 | 高价档 |
 | 19 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | ¥24 | `shanyue` | — | 高价档 |
 | 20 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | ¥24 | `yxr888` | — | 高价档 |
 | 21 | [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | ¥25 | — | — | 高价档 |
@@ -387,45 +676,45 @@
 | 1 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | 航空母舰 | 500GB / 月 | ¥30/月 | **¥0.06** |
 | 2 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | 超级航母 | 10TB / 月 | ¥600/月 | **¥0.06** |
 | 3 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | 战列舰 | 300GB / 月 | ¥20/月 | **¥0.07** |
-| 4 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 无界 Infinity | 1800GB / 月 | ¥130/月 | **¥0.07** |
+| 4 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 无界 Infinity | 2200GB / 月 | ¥155.9/月 | **¥0.07** |
 | 5 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | 巡洋舰 | 200GB / 月 | ¥15/月 | **¥0.07** |
-| 6 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 跨境全球拼 | 1.0TB / 月 | ¥79/月 | **¥0.08** |
-| 7 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 极致版 | 1.2TB / 月 | ¥95/月 | **¥0.08** |
-| 8 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | 驱逐舰 | 100GB / 月 | ¥8/月 | **¥0.08** |
-| 9 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 至尊金牌拼 | 600GB / 月 | ¥50/月 | **¥0.08** |
-| 10 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 尊享版 | 600GB / 月 | ¥55/月 | **¥0.09** |
-| 11 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 天天尝鲜拼 | 100GB / 月 | ¥9.9/月 | **¥0.10** |
-| 12 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 万人好评拼 | 200GB / 月 | ¥19.9/月 | **¥0.10** |
-| 13 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 舒享版 | 350GB / 月 | ¥35/月 | **¥0.10** |
-| 14 | [浪网](https://www.jichangyyds.com/brands/langwang/) | 商业 | 2000GB / 月 | ¥200/月 | **¥0.10** |
-| 15 | [FlyV](https://www.jichangyyds.com/brands/flyv/) | 商业方案 | 1843GB / 月 | ¥190/月 | **¥0.10** |
-| 16 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 御风 (Mastery) | 1.2TB / 月 | ¥127/月 | **¥0.11** |
-| 17 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 凌云 Soar | 830GB / 月 | ¥90/月 | **¥0.11** |
-| 18 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 破风 (Breaking) | 500GB / 月 | ¥57/月 | **¥0.11** |
-| 19 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 钻石穹顶 | 1600GB / 月 | ¥185/月 | **¥0.12** |
-| 20 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) | 忘忧链接 | 1.0TB / 月 | ¥117/月 | **¥0.12** |
-| 21 | [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | 顶阶商业 · 全球骨干 | 1600GB / 月 | ¥190/月 | **¥0.12** |
-| 22 | [暮光加速](https://www.jichangyyds.com/brands/muguang/) | 至尊版 | 1500GB / 月 | ¥180/月 | **¥0.12** |
-| 23 | [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | 凌霄 | 1500GB / 月 | ¥180/月 | **¥0.12** |
-| 24 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 跃云 Leap | 330GB / 月 | ¥40/月 | **¥0.12** |
-| 25 | [FlyV](https://www.jichangyyds.com/brands/flyv/) | 进阶方案 | 380GB / 月 | ¥50/月 | **¥0.13** |
-| 26 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 轻享版 | 150GB / 月 | ¥20/月 | **¥0.13** |
-| 27 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 黄金序列 | 360GB / 月 | ¥48/月 | **¥0.13** |
-| 28 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 跃迁 Warp | 1.0TB / 月 | ¥134/月 | **¥0.13** |
-| 29 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 乘风 (Riding) | 200GB / 月 | ¥27/月 | **¥0.14** |
-| 30 | [FlyV](https://www.jichangyyds.com/brands/flyv/) | 高端方案 | 800GB / 月 | ¥110/月 | **¥0.14** |
-| 31 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 瞬移 Teleport | 600GB / 月 | ¥84/月 | **¥0.14** |
-| 32 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | 灵狸标准版 | 250GB / 月 | ¥35/月 | **¥0.14** |
-| 33 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 铂金至臻 | 750GB / 月 | ¥105/月 | **¥0.14** |
-| 34 | [Firefly](https://www.jichangyyds.com/brands/firefly/) | Firefly Blaze | 600GB / 月 | ¥85/月 | **¥0.14** |
-| 35 | [暮光加速](https://www.jichangyyds.com/brands/muguang/) | 旗舰版 | 700GB / 月 | ¥100/月 | **¥0.14** |
-| 36 | [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | 破晓 | 700GB / 月 | ¥100/月 | **¥0.14** |
-| 37 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 飞跃 Leap | 300GB / 月 | ¥44/月 | **¥0.15** |
-| 38 | [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | 高阶专线 · 全球智联 | 750GB / 月 | ¥110/月 | **¥0.15** |
-| 39 | [Firefly](https://www.jichangyyds.com/brands/firefly/) | Firefly Plus | 300GB / 月 | ¥45/月 | **¥0.15** |
-| 40 | [Firefly](https://www.jichangyyds.com/brands/firefly/) | Firefly Nova | 1.0TB / 月 | ¥150/月 | **¥0.15** |
+| 6 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 极致版 | 1.2TB / 月 | ¥95/月 | **¥0.08** |
+| 7 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | 驱逐舰 | 100GB / 月 | ¥8/月 | **¥0.08** |
+| 8 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 尊享版 | 600GB / 月 | ¥55/月 | **¥0.09** |
+| 9 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 舒享版 | 350GB / 月 | ¥35/月 | **¥0.10** |
+| 10 | [浪网](https://www.jichangyyds.com/brands/langwang/) | 商业 | 2000GB / 月 | ¥200/月 | **¥0.10** |
+| 11 | [FlyV](https://www.jichangyyds.com/brands/flyv/) | 商业方案 | 1843GB / 月 | ¥190/月 | **¥0.10** |
+| 12 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 御风 (Mastery) | 1.2TB / 月 | ¥127/月 | **¥0.11** |
+| 13 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 凌云 Soar | 1000GB / 月 | ¥107.9/月 | **¥0.11** |
+| 14 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 破风 (Breaking) | 500GB / 月 | ¥57/月 | **¥0.11** |
+| 15 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 跃云 Leap | 420GB / 月 | ¥47.9/月 | **¥0.11** |
+| 16 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 钻石穹顶 | 1600GB / 月 | ¥185/月 | **¥0.12** |
+| 17 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) | 忘忧链接 | 1.0TB / 月 | ¥117/月 | **¥0.12** |
+| 18 | [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | 顶阶商业 · 全球骨干 | 1600GB / 月 | ¥190/月 | **¥0.12** |
+| 19 | [暮光加速](https://www.jichangyyds.com/brands/muguang/) | 至尊版 | 1500GB / 月 | ¥180/月 | **¥0.12** |
+| 20 | [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | BGP 智能优化 · 商业方案 | 1500GB / 月 | ¥180/月 | **¥0.12** |
+| 21 | [U1S1](https://www.jichangyyds.com/brands/u1s1/) | u1s1 · 我全都要包 | 1500GB / 月 | ¥180/月 | **¥0.12** |
+| 22 | [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | 凌霄 | 1500GB / 月 | ¥180/月 | **¥0.12** |
+| 23 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | 极连云 · 旗舰套餐 | 500GB / 月 | ¥61/月 | **¥0.12** |
+| 24 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | 极连云 · 尊享套餐 | 1000GB / 月 | ¥122/月 | **¥0.12** |
+| 25 | [sogo云](https://www.jichangyyds.com/brands/sogoyun/) | 优选版 | 350GB / 月 | ¥45/月 | **¥0.13** |
+| 26 | [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | 旗舰 1T | 1000GB / 月 | ¥130/月 | **¥0.13** |
+| 27 | [FlyV](https://www.jichangyyds.com/brands/flyv/) | 进阶方案 | 380GB / 月 | ¥50/月 | **¥0.13** |
+| 28 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 轻享版 | 150GB / 月 | ¥20/月 | **¥0.13** |
+| 29 | [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | BGP 智能优化 · 进阶方案 | 300GB / 月 | ¥40/月 | **¥0.13** |
+| 30 | [U1S1](https://www.jichangyyds.com/brands/u1s1/) | u1s1 · 你以为用不到包 | 300GB / 月 | ¥40/月 | **¥0.13** |
+| 31 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 黄金序列 | 360GB / 月 | ¥48/月 | **¥0.13** |
+| 32 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 跃迁 Warp | 1.0TB / 月 | ¥134/月 | **¥0.13** |
+| 33 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 乘风 (Riding) | 200GB / 月 | ¥27/月 | **¥0.14** |
+| 34 | [FlyV](https://www.jichangyyds.com/brands/flyv/) | 高端方案 | 800GB / 月 | ¥110/月 | **¥0.14** |
+| 35 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | 灵狸标准版 | 250GB / 月 | ¥35/月 | **¥0.14** |
+| 36 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 瞬移 Teleport | 600GB / 月 | ¥84/月 | **¥0.14** |
+| 37 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 铂金至臻 | 750GB / 月 | ¥105/月 | **¥0.14** |
+| 38 | [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | 闪光 500G | 500GB / 月 | ¥70/月 | **¥0.14** |
+| 39 | [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 飞猫 · 银河版 | 600GB / 月 | ¥85/月 | **¥0.14** |
+| 40 | [Firefly](https://www.jichangyyds.com/brands/firefly/) | Firefly Blaze | 600GB / 月 | ¥85/月 | **¥0.14** |
 
-> 共 76 个可计算套餐，此处列出最便宜的 40 个。
+> 共 120 个可计算套餐，此处列出最便宜的 40 个。
 
 > ⚠️ **每 GB 便宜不等于划算。** 大流量套餐摊薄了单价，但如果你一个月只用 50GB，
 > 买 1TB 的套餐每 GB 再便宜也是浪费。先估自己的实际用量，方法见
@@ -501,11 +790,11 @@
 | 机场品牌 | 评分 | 计分维度 | 逐项得分 |
 | --- | ---: | ---: | --- |
 | [可信云](https://www.jichangyyds.com/brands/kexinyun/) | **4.4** / 5 | 5 | 价格竞争力 0.77/1.2；本站实测 1.20/1.2；实测下载速度 0.98/1；流媒体与 AI 解锁 1.00/1；节点规模 0.30/0.6 |
-| [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | **4.3** / 5 | 5 | 价格竞争力 0.53/1.2；本站实测 1.20/1.2；实测下载速度 1.00/1；流媒体与 AI 解锁 0.88/1；节点规模 0.51/0.6 |
-| [光年梯](https://www.jichangyyds.com/brands/guangnianti/) | **4.3** / 5 | 5 | 价格竞争力 0.53/1.2；本站实测 1.20/1.2；实测下载速度 0.98/1；流媒体与 AI 解锁 1.00/1；节点规模 0.37/0.6 |
 | [edgenova](https://www.jichangyyds.com/brands/edgenova/) | **4.3** / 5 | 5 | 价格竞争力 0.67/1.2；本站实测 1.20/1.2；实测下载速度 1.00/1；流媒体与 AI 解锁 1.00/1；节点规模 0.25/0.6 |
 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | **4.3** / 5 | 5 | 价格竞争力 0.67/1.2；本站实测 1.20/1.2；实测下载速度 1.00/1；流媒体与 AI 解锁 1.00/1；节点规模 0.23/0.6 |
 | [速界](https://www.jichangyyds.com/brands/sujie/) | **4.3** / 5 | 5 | 价格竞争力 0.67/1.2；本站实测 1.20/1.2；实测下载速度 0.96/1；流媒体与 AI 解锁 1.00/1；节点规模 0.31/0.6 |
+| [光年梯](https://www.jichangyyds.com/brands/guangnianti/) | **4.3** / 5 | 5 | 价格竞争力 0.53/1.2；本站实测 1.20/1.2；实测下载速度 0.98/1；流媒体与 AI 解锁 1.00/1；节点规模 0.37/0.6 |
+| [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | **4.3** / 5 | 5 | 价格竞争力 0.53/1.2；本站实测 1.20/1.2；实测下载速度 1.00/1；流媒体与 AI 解锁 0.88/1；节点规模 0.51/0.6 |
 | [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | **4.2** / 5 | 5 | 价格竞争力 0.58/1.2；本站实测 1.20/1.2；实测下载速度 0.94/1；流媒体与 AI 解锁 1.00/1；节点规模 0.29/0.6 |
 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | **4.2** / 5 | 5 | 价格竞争力 0.53/1.2；本站实测 1.20/1.2；实测下载速度 1.00/1；流媒体与 AI 解锁 1.00/1；节点规模 0.33/0.6 |
 | [宇宙云](https://www.jichangyyds.com/brands/yuzhouyun/) | **4.2** / 5 | 5 | 价格竞争力 0.44/1.2；本站实测 1.20/1.2；实测下载速度 0.94/1；流媒体与 AI 解锁 1.00/1；节点规模 0.36/0.6 |
@@ -514,9 +803,9 @@
 | [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | **4.0** / 5 | 5 | 价格竞争力 0.54/1.2；本站实测 1.20/1.2；实测下载速度 0.98/1；流媒体与 AI 解锁 0.80/1；节点规模 0.18/0.6 |
 | [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | **3.9** / 5 | 5 | 价格竞争力 0.33/1.2；本站实测 1.20/1.2；实测下载速度 0.55/1；流媒体与 AI 解锁 1.00/1；节点规模 0.53/0.6 |
 | [U1S1](https://www.jichangyyds.com/brands/u1s1/) | **3.7** / 5 | 5 | 价格竞争力 0.44/1.2；本站实测 1.20/1.2；实测下载速度 0.40/1；流媒体与 AI 解锁 1.00/1；节点规模 0.29/0.6 |
-| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | **3.6** / 5 | 3 | 价格竞争力 0.62/1.2；本站实测 0.60/1.2；流媒体与 AI 解锁 1.00/1 |
 | [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | **3.6** / 5 | 5 | 价格竞争力 0.22/1.2；本站实测 1.20/1.2；实测下载速度 0.60/1；流媒体与 AI 解锁 0.75/1；节点规模 0.53/0.6 |
 | [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | **3.5** / 5 | 5 | 价格竞争力 0.44/1.2；本站实测 1.20/1.2；实测下载速度 0.33/1；流媒体与 AI 解锁 0.90/1；节点规模 0.20/0.6 |
+| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | **3.4** / 5 | 3 | 价格竞争力 0.48/1.2；本站实测 0.60/1.2；流媒体与 AI 解锁 1.00/1 |
 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | **3.2** / 5 | 3 | 价格竞争力 0.27/1.2；本站实测 0.60/1.2；流媒体与 AI 解锁 1.00/1 |
 | [动力港](https://www.jichangyyds.com/brands/dongligang/) | **2.9** / 5 | 3 | 价格竞争力 0.98/1.2；本站实测 0.00/1.2；节点规模 0.42/0.6 |
 
@@ -553,40 +842,39 @@
 
 | 场景 | 符合的品牌数 | 该场景下的前三 |
 | --- | ---: | --- |
-| [便宜机场推荐](docs/scenarios/性价比机场推荐-便宜机场排行.md) | 18 | 拼好连、杏花云、宝云 |
-| [稳定机场推荐](docs/scenarios/稳定机场推荐.md) | 27 | 跨界云、微风网络、飞猫云 |
-| [专线机场推荐](docs/scenarios/专线机场推荐.md) | 17 | 微风网络、飞猫云、极速Cloud |
-| [机场优惠码推荐](docs/scenarios/coupon.md) | 22 | 跨界云、一翻云、极速Cloud |
+| [便宜机场推荐](docs/scenarios/性价比机场推荐-便宜机场排行.md) | 17 | edgenova、可信云、快狸 |
+| [稳定机场推荐](docs/scenarios/稳定机场推荐.md) | 29 | 跨界云、微风网络、飞猫云 |
+| [专线机场推荐](docs/scenarios/专线机场推荐.md) | 19 | 跨界云、微风网络、飞猫云 |
+| [机场优惠码推荐](docs/scenarios/coupon.md) | 22 | 跨界云、一翻云、edgenova |
 | [Clash 机场推荐](docs/scenarios/clash机场推荐-机场推荐clash.md) | 24 | 跨界云、微风网络、飞猫云 |
 | [Shadowrocket 机场推荐](docs/scenarios/shadowrocket.md) | 24 | 跨界云、微风网络、飞猫云 |
 | [v2rayN 机场推荐](docs/scenarios/v2rayn.md) | 24 | 跨界云、微风网络、飞猫云 |
 | [sing-box 机场推荐](docs/scenarios/sing-box.md) | 24 | 跨界云、微风网络、飞猫云 |
 | [圈 X 机场推荐](docs/scenarios/quantumult-x.md) | 24 | 跨界云、微风网络、飞猫云 |
-| [ChatGPT 机场推荐](docs/scenarios/chatgpt.md) | 27 | 跨界云、微风网络、飞猫云 |
-| [流媒体解锁机场推荐](docs/scenarios/streaming.md) | 27 | 跨界云、微风网络、飞猫云 |
-| [晚高峰稳定机场推荐](docs/scenarios/peak-hour.md) | 27 | 跨界云、微风网络、飞猫云 |
-| [游戏低延迟机场推荐](docs/scenarios/gaming.md) | 27 | 跨界云、微风网络、飞猫云 |
-| [免费试用机场推荐](docs/scenarios/机场试用-免费试用机场推荐.md) | 18 | 拼好连、杏花云、宝云 |
+| [ChatGPT 机场推荐](docs/scenarios/chatgpt.md) | 29 | 跨界云、微风网络、飞猫云 |
+| [流媒体解锁机场推荐](docs/scenarios/streaming.md) | 29 | 跨界云、微风网络、飞猫云 |
+| [晚高峰稳定机场推荐](docs/scenarios/peak-hour.md) | 29 | 跨界云、微风网络、飞猫云 |
+| [游戏低延迟机场推荐](docs/scenarios/gaming.md) | 29 | 跨界云、微风网络、飞猫云 |
+| [免费试用机场推荐](docs/scenarios/机场试用-免费试用机场推荐.md) | 17 | edgenova、可信云、快狸 |
 | [梯子推荐](docs/scenarios/梯子推荐-机场梯子怎么选.md) | 24 | 跨界云、微风网络、飞猫云 |
 
-> 表里的「前三」按各场景自己的筛选条件取，**不是推荐榜顺序**。
+> 表里的「前三」按各场景自己的筛选条件取，**不是推荐榜顺序**；只列与本站有合作关系的品牌（含拼好连），第三方外部品牌的价格见纯价格表与每 GB 成本表。
 > 完整筛选标准与完整名单见 [场景选购指南](docs/scenarios.md)。
 
 ---
 
 ## 客户端推荐
 
-先查你要买的机场给不给订阅链接，再挑客户端。30 家里有 12 家暂不提供订阅链接，买回去只能用它自己的 App，第三方客户端装了也导不进。
+先查你要买的机场给不给订阅链接，再挑客户端。30 家里有 26 家暂不提供订阅链接，买回去只能用它自己的 App，第三方客户端装了也导不进。
 
-**30 家的订阅方式（中央库记录，以各家公告为准）**
+**30 家的订阅方式（本站现行口径，以各家公告为准）**
 
 | 订阅方式 | 家数 | 品牌 |
 | --- | ---: | --- |
-| 官方客户端登录即用（第三方客户端是否可用见逐家速览） | 2 | 跨界云、一翻云 |
-| 提供订阅链接，部分第三方客户端不支持 | 7 | 微风网络、飞猫云、闪跃、星岛梦、光速云、二猫云、全球云 |
-| 暂不提供订阅链接，只能用自家客户端 | 12 | Firefly、无忧链接、唯兔云、U1S1、极连云、光年梯、edgenova、可信云、快狸、sogo云、速界、宇宙云 |
-| 待核实 | 7 | 暮光加速、FlyV、梯子云、浪网、灵动云、隐形人、拼好连 |
-| 未写明 | 2 | 极速Cloud、动力港 |
+| 官方客户端免订阅，也支持第三方客户端（订阅链接向商家领取） | 1 | 跨界云 |
+| 提供订阅链接（本站确认） | 1 | 拼好连 |
+| 暂不提供订阅链接，只能用自家客户端 | 26 | edgenova、可信云、快狸、速界、光速云、极连云、光年梯、无忧链接、唯兔云、暮光加速、一翻云、二猫云、全球云、U1S1、灵动云、闪跃、隐形人、飞猫云、Firefly、星岛梦、sogo云、宇宙云、FlyV、梯子云、微风网络、浪网 |
+| 尚未确定（本站没有核实到） | 2 | 动力港、极速Cloud |
 
 **提供订阅链接时，常用客户端**（只列官方发布页，第三方下载站的安装包不要用）：
 
@@ -622,40 +910,40 @@ REALITY 项目自述是 REALITY 协议的服务端实现，基于 Go 标准库 t
 
 ## 按订阅方式、流量重置筛选（30 家）
 
-全部从中央库现算。**设备数与限速**：中央库对这 30 家都没有逐家记录，表里照实写「未写明」，下单前请在该家套餐页确认，不要按别处的说法默认。
+全部从中央库现算（订阅方式一列按本站现行口径：合作品牌 = 不提供订阅链接，跨界云例外；拼好连 = 提供；其余外部品牌 = 尚未确定）。**设备数与限速**：中央库对这 30 家都没有逐家记录，表里照实写「未写明」，下单前请在该家套餐页确认，不要按别处的说法默认。
 
 | 机场品牌 | 订阅方式 | 流量重置 | 不限时流量包 | 设备数 | 限速 |
 | --- | --- | --- | --- | --- | --- |
-| [动力港](https://www.jichangyyds.com/brands/dongligang/) | 未写明 | 按月 | 有（3 种） | 未写明 | 未写明 |
-| [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 待核实 | 按月 | 有（1 种） | 未写明 | 未写明 |
+| [动力港](https://www.jichangyyds.com/brands/dongligang/) | 是否提供订阅链接尚未确定（本站没有核实到） | 按月 | 有（3 种） | 未写明 | 未写明 |
+| [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 提供订阅链接（本站确认）；价格、档位以官网下单页为准 | 按月 | 有（1 种） | 未写明 | 未写明 |
 | [edgenova](https://www.jichangyyds.com/brands/edgenova/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [可信云](https://www.jichangyyds.com/brands/kexinyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 未写明 | 未写明 | 未写明 |
 | [速界](https://www.jichangyyds.com/brands/sujie/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 未写明 | 未写明 | 未写明 |
-| [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | 提供订阅链接，部分第三方客户端不支持 | 未写明 | 未写明 | 未写明 | 未写明 |
+| [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [光年梯](https://www.jichangyyds.com/brands/guangnianti/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) | 暂不提供订阅链接，只能用它自己的客户端 | 按月 | 有（2 种） | 未写明 | 未写明 |
 | [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
-| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 官方客户端免订阅，也支持第三方客户端 | 按月 | 有（1 种） | 未写明 | 未写明 |
-| [暮光加速](https://www.jichangyyds.com/brands/muguang/) | 待核实 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
-| [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 只用官方客户端（不提供第三方订阅） | 按月 | 有（3 种） | 未写明 | 未写明 |
-| [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | 提供订阅链接，部分第三方客户端不支持 | 未写明 | 未写明 | 未写明 | 未写明 |
-| [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | 提供订阅链接，部分第三方客户端不支持 | 未写明 | 未写明 | 未写明 | 未写明 |
+| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 官方客户端免订阅，也支持第三方客户端（订阅链接向商家领取，本站 2026-10-19 确认） | 按月 | 有（1 种） | 未写明 | 未写明 |
+| [暮光加速](https://www.jichangyyds.com/brands/muguang/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
+| [一翻云](https://www.jichangyyds.com/brands/yifanyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 按月 | 有（3 种） | 未写明 | 未写明 |
+| [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
+| [全球云](https://www.jichangyyds.com/brands/quanqiuyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [U1S1](https://www.jichangyyds.com/brands/u1s1/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
-| [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | 待核实 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
-| [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 提供订阅链接，部分第三方客户端不支持 | 按月 | 未写明 | 未写明 | 未写明 |
-| [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 待核实 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
-| [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 提供订阅链接，部分第三方客户端不支持 | 未写明 | 未写明 | 未写明 | 未写明 |
+| [灵动云](https://www.jichangyyds.com/brands/lingdongyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
+| [闪跃](https://www.jichangyyds.com/brands/shanyue/) | 暂不提供订阅链接，只能用它自己的客户端 | 按月 | 未写明 | 未写明 | 未写明 |
+| [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
+| [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [Firefly](https://www.jichangyyds.com/brands/firefly/) | 暂不提供订阅链接，只能用它自己的客户端 | 按月 | 有（1 种） | 未写明 | 未写明 |
-| [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | 提供订阅链接，部分第三方客户端不支持 | 未写明 | 未写明 | 未写明 | 未写明 |
+| [星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [sogo云](https://www.jichangyyds.com/brands/sogoyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 未写明 | 未写明 | 未写明 | 未写明 |
 | [宇宙云](https://www.jichangyyds.com/brands/yuzhouyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 按月 | 未写明 | 未写明 | 未写明 |
-| [FlyV](https://www.jichangyyds.com/brands/flyv/) | 待核实 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
-| [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | 待核实 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
-| [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 提供订阅链接，部分第三方客户端不支持 | 按月 | 有（2 种） | 未写明 | 未写明 |
-| [浪网](https://www.jichangyyds.com/brands/langwang/) | 待核实 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
-| [极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) | 未写明 | 按月 | 未写明 | 未写明 | 未写明 |
+| [FlyV](https://www.jichangyyds.com/brands/flyv/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
+| [梯子云](https://www.jichangyyds.com/brands/tiziyun/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
+| [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | 暂不提供订阅链接，只能用它自己的客户端 | 按月 | 有（2 种） | 未写明 | 未写明 |
+| [浪网](https://www.jichangyyds.com/brands/langwang/) | 暂不提供订阅链接，只能用它自己的客户端 | 部分档位重置周期未核对 | 有（3 种） | 未写明 | 未写明 |
+| [极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) | 是否提供订阅链接尚未确定（本站没有核实到） | 按月 | 未写明 | 未写明 | 未写明 |
 
 > 「按月」= 中央库记录的每个套餐流量都写明「/ 月」。「未写明」只表示中央库没有记录，**不等于没有**。
 
@@ -1049,7 +1337,7 @@ IEPL 指国际以太网专线，同样是运营商专线产品，与 IPLC 定位
 
 **推荐榜顺序**：由编辑决定，**掺入了合作关系**，已在榜单上方与 [关于我们](https://www.jichangyyds.com/about/) 写明。
 
-**本仓库不承诺持续更新。** 数据快照日期 2026-10-13。
+**本仓库不承诺持续更新。** 数据快照日期 2026-12-05。
 完整方法论见 [docs/methodology.md](docs/methodology.md)。
 
 ---
@@ -1059,7 +1347,7 @@ IEPL 指国际以太网专线，同样是运营商专线产品，与 IPLC 定位
 - 本清单为信息整理，**不构成购买建议**。所有服务的可用性、价格、条款以其官网为准。
 - 部分链接为推广链接，本站可能因此获得佣金。**这一点影响推荐榜的排序**，已在上方写明；
   **不影响**纯价格表、每 GB 成本表与实测数据表。
-- 机场行业变动频繁，本页数据为 2026-10-13 快照，**可能已经过时**。
+- 机场行业变动频繁，本页数据为 2026-12-05 快照，**可能已经过时**。
 - 请遵守你所在司法辖区的法律法规。
 
 ---
