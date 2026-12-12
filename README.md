@@ -5,6 +5,46 @@
 > **2** 家风险名单公开标注，附 189 条问答与每 GB 成本对照表。
 > 数据快照日期 2026-08-23｜完整版：[机场YYDS](https://www.jichangyyds.com/)
 
+<!--vis:top:start-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="机场推荐 2026 实测清单与选购指南" src="assets/banner-light.svg">
+</picture>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="#完整清单30-家"><img src="assets/n-pick.svg" alt="完整清单" width="200"></a></td>
+<td align="center" width="33%"><a href="#纯价格表不受推荐影响"><img src="assets/n-price.svg" alt="纯价格表" width="200"></a></td>
+<td align="center" width="33%"><a href="#每-gb-流量成本排序"><img src="assets/n-gb.svg" alt="每 GB 成本" width="200"></a></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="#晚高峰实测数据16-家"><img src="assets/n-test.svg" alt="晚高峰实测" width="200"></a></td>
+<td align="center" width="33%"><a href="#编辑评分与算法19-家"><img src="assets/n-score.svg" alt="编辑评分" width="200"></a></td>
+<td align="center" width="33%"><a href="#风险名单"><img src="assets/n-risk.svg" alt="风险名单" width="200"></a></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="#按场景怎么选"><img src="assets/n-scene.svg" alt="按场景选" width="200"></a></td>
+<td align="center" width="33%"><a href="#按订阅方式流量重置筛选30-家"><img src="assets/n-sub.svg" alt="订阅方式" width="200"></a></td>
+<td align="center" width="33%"><a href="#常见问题189-条"><img src="assets/n-faq.svg" alt="常见问题" width="200"></a></td>
+</tr>
+</table>
+
+**本站推荐位前四**
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>TOP 1 · <a href="https://www.jichangyyds.com/brands/kuajieyun/">跨界云</a></b><br><sub><b>¥23.9</b> / 月起<br>优惠码 <code>kuajie</code> → 券后 ¥19.12<br>编辑评分 3.4 / 5<br>官方客户端免订阅，也支持第三方客户端</sub></td>
+<td width="50%" valign="top"><b>TOP 2 · <a href="https://www.jichangyyds.com/brands/weifengwangluo/">微风网络</a></b><br><sub><b>¥27</b> / 月起<br>编辑评分 数据不足<br>暂不提供订阅链接</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>TOP 3 · <a href="https://www.jichangyyds.com/brands/feimaoyun/">飞猫云</a></b><br><sub><b>¥25</b> / 月起<br>编辑评分 3.6 / 5<br>暂不提供订阅链接</sub></td>
+<td width="50%" valign="top"><b>TOP 4 · <a href="https://www.jichangyyds.com/brands/muguang/">暮光加速</a></b><br><sub><b>¥20</b> / 月起<br>优惠码 <code>mm88</code><br>编辑评分 数据不足<br>暂不提供订阅链接</sub></td>
+</tr>
+</table>
+
+<sub>推荐位含合作关系，名次由编辑决定，不是按价格或性能排的；价格与评分取自下方完整清单，评分与名次无关。</sub>
+<!--vis:top:end-->
+
 > **一句话回答：** 机场推荐没有唯一答案，先定预算再选线路。
 > 本清单收录 **30** 家可核实独立官网的机场，其中 **16** 家完成本站晚高峰实测。
 > 价格最低的是 **动力港**（¥8／月起），实测香港中位速度最高的是 **一翻云**（145.64 MB/s），编辑评分最高的是 **edgenova**（4.5 / 5）。
@@ -65,6 +105,11 @@
 - 其余品牌的最低月付与优惠码和上一期（2026-12-05）一致，中央库逐家比对
 
 ---
+
+<!--vis:p1:start-->
+<img src="assets/p1.svg" alt="PART 1 选购" width="800">
+
+<!--vis:p1:end-->
 
 ## 这份清单和别处的不一样在哪
 
@@ -219,6 +264,10 @@
 
 ### 低价走量（8 家，¥8 – 18）
 
+<!--vis:t-low:start-->
+<img src="assets/t-low.svg" alt="低价走量" height="30">
+<!--vis:t-low:end-->
+
 | 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 | 资料口径 |
 | --- | ---: | --- | ---: | ---: | ---: | :---: |
 | [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | ¥17 | — | — | 4.2 | 48 | ✅ |
@@ -236,6 +285,10 @@
 >
 
 ### 主流性价比（9 家，¥19 – 20）
+
+<!--vis:t-mid:start-->
+<img src="assets/t-mid.svg" alt="主流性价比" height="30">
+<!--vis:t-mid:end-->
 
 | 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 | 资料口径 |
 | --- | ---: | --- | ---: | ---: | ---: | :---: |
@@ -264,6 +317,10 @@
 > ⚠️ **拼好连**（10-24 调价为 ¥19.9 起，档位随之移到主流性价比）：下单前必看（运营方在购买流程中明确标示的原文，非本站推断）：「无法提供相关教程和使用说明。不会使用请勿购买，没有退款政策」——即不提供客户端配置或使用指导，且没有退款政策，需自行解决或另找教程；不熟悉 Clash / Shadowrocket 导入订阅的用户，请先确认自己能独立完成配置再购买。2026-10-24 按本站核对的官网截图更新：运营方套餐为四档月付：天天尝鲜拼 ¥19.9 / 50GB · 万人好评拼 ¥35 / 100GB · 至尊金牌拼 ¥68 / 200GB · 跨境全球拼 ¥120 / 350GB；另有一次性流量包：随心充能包（不限时） ¥70 / 150GB。本站不反推年付价格，也没有写入年付数字。本站尚未对拼好连做任何测速、解锁或晚高峰实测，运营方页面上写的限速、覆盖国家数、解锁与 SLA 等说法本站均未核实，所以这里不转述。拼好连运营方与本站有合作关系。本站建议：先买一个月自己测，好用再续长周期。
 
 ### 高价档（13 家，¥23.9 – 30）
+
+<!--vis:t-high:start-->
+<img src="assets/t-high.svg" alt="高价档" height="30">
+<!--vis:t-high:end-->
 
 | 机场品牌 | 最低月付 | 优惠码 | 券后 | 编辑评分 | 节点数 | 资料口径 |
 | --- | ---: | --- | ---: | ---: | ---: | :---: |
@@ -617,6 +674,11 @@
 
 ---
 
+<!--vis:p2:start-->
+<img src="assets/p2.svg" alt="PART 2 数据" width="800">
+
+<!--vis:p2:end-->
+
 ## 纯价格表（不受推荐影响）
 
 **这张表只按价格升序，与合作关系无关。** 与上面的推荐榜对比着看。
@@ -808,6 +870,11 @@
 
 ---
 
+<!--vis:p3:start-->
+<img src="assets/p3.svg" alt="PART 3 风险、场景与订阅" width="800">
+
+<!--vis:p3:end-->
+
 ## 风险名单
 
 **2 家**已停止运营或被社区报告跑路。
@@ -941,6 +1008,11 @@ REALITY 项目自述是 REALITY 协议的服务端实现，基于 Go 标准库 t
 > 「按月」= 中央库记录的每个套餐流量都写明「/ 月」。「未写明」只表示中央库没有记录，**不等于没有**。
 
 ---
+
+<!--vis:p4:start-->
+<img src="assets/p4.svg" alt="PART 4 问答、文章与方法" width="800">
+
+<!--vis:p4:end-->
 
 ## 常见问题（189 条）
 
@@ -1352,3 +1424,10 @@ IEPL 指国际以太网专线，同样是运营商专线产品，与 IPLC 定位
 **我们更正过的记录都留在页面上**，见上方「更正记录」。
 
 完整版与最新数据：**[机场YYDS · www.jichangyyds.com](https://www.jichangyyds.com/)**
+
+<!--vis:foot:start-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="机场YYDS 页脚" src="assets/footer-light.svg" width="760">
+</picture>
+<!--vis:foot:end-->
